@@ -1,0 +1,37 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer gold circle -->
+  <circle cx="100" cy="100" r="95" fill="none" stroke="#c9a84c" stroke-width="8"/>
+  
+  <!-- Inner navy circle -->
+  <circle cx="100" cy="100" r="85" fill="#0d1b2a"/>
+  
+  <!-- Inner gold circle -->
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#c9a84c" stroke-width="2"/>
+  
+  <!-- White circle border -->
+  <circle cx="100" cy="100" r="90" fill="none" stroke="white" stroke-width="3"/>
+  
+  <!-- Three stars -->
+  <!-- Left star -->
+  <g transform="translate(60, 70)">
+    <polygon points="0,-8 2.4,-2.4 8,-0.8 3.2,3.2 4.8,9.6 0,6.4 -4.8,9.6 -3.2,3.2 -8,-0.8 -2.4,-2.4" fill="#c9a84c" stroke="white" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Center star (larger) -->
+  <g transform="translate(100, 55)">
+    <polygon points="0,-12 3.6,-3.6 12,-1.2 4.8,4.8 7.2,14.4 0,9.6 -7.2,14.4 -4.8,4.8 -12,-1.2 -3.6,-3.6" fill="#c9a84c" stroke="white" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Right star -->
+  <g transform="translate(140, 70)">
+    <polygon points="0,-8 2.4,-2.4 8,-0.8 3.2,3.2 4.8,9.6 0,6.4 -4.8,9.6 -3.2,3.2 -8,-0.8 -2.4,-2.4" fill="#c9a84c" stroke="white" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Text: MAXIMUM HOSPITALITY -->
+  <text x="100" y="130" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#c9a84c" text-anchor="middle" letter-spacing="2">
+    MAXIMUM
+  </text>
+  <text x="100" y="152" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#c9a84c" text-anchor="middle" letter-spacing="2">
+    HOSPITALITY
+  </text>
+</svg>
